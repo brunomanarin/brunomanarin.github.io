@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:05:59.766Z",
+  "generatedAt": "2026-12-05T23:45:24.008Z",
   "profile": {
     "name": "Bruno Manarin",
     "image": "https://i.scdn.co/image/ab6775700000ee859e63fb1adc88f6fc9320c823",
@@ -63,33 +63,6 @@
           "name": "Kino",
           "type": "artist",
           "uri": "spotify:artist:2jkl2xJVm71azWAgZKyf42"
-        },
-        {
-          "external_urls": {
-            "spotify": "https://open.spotify.com/artist/43sZBwHjahUvgbx1WNIkIz"
-          },
-          "href": "https://api.spotify.com/v1/artists/43sZBwHjahUvgbx1WNIkIz",
-          "id": "43sZBwHjahUvgbx1WNIkIz",
-          "images": [
-            {
-              "height": 640,
-              "url": "https://i.scdn.co/image/ab6761610000e5eb0d86c8971cc4d6fa63d58bae",
-              "width": 640
-            },
-            {
-              "height": 320,
-              "url": "https://i.scdn.co/image/ab676161000051740d86c8971cc4d6fa63d58bae",
-              "width": 320
-            },
-            {
-              "height": 160,
-              "url": "https://i.scdn.co/image/ab6761610000f1780d86c8971cc4d6fa63d58bae",
-              "width": 160
-            }
-          ],
-          "name": "Creed",
-          "type": "artist",
-          "uri": "spotify:artist:43sZBwHjahUvgbx1WNIkIz"
         },
         {
           "external_urls": {
@@ -468,81 +441,6 @@
           "track_number": 6,
           "type": "track",
           "uri": "spotify:track:7ku36JkO75u7IKpKZaMzen"
-        },
-        {
-          "album": {
-            "album_type": "album",
-            "artists": [
-              {
-                "external_urls": {
-                  "spotify": "https://open.spotify.com/artist/06O23tLg0or676h8EEzH7W"
-                },
-                "href": "https://api.spotify.com/v1/artists/06O23tLg0or676h8EEzH7W",
-                "id": "06O23tLg0or676h8EEzH7W",
-                "name": "Pastel Ghost",
-                "type": "artist",
-                "uri": "spotify:artist:06O23tLg0or676h8EEzH7W"
-              }
-            ],
-            "external_urls": {
-              "spotify": "https://open.spotify.com/album/2FQieUp8BxPN7OR8fE76TE"
-            },
-            "href": "https://api.spotify.com/v1/albums/2FQieUp8BxPN7OR8fE76TE",
-            "id": "2FQieUp8BxPN7OR8fE76TE",
-            "images": [
-              {
-                "height": 640,
-                "url": "https://i.scdn.co/image/ab67616d0000b2736bbea59f1d07d69f8ca5350b",
-                "width": 640
-              },
-              {
-                "height": 300,
-                "url": "https://i.scdn.co/image/ab67616d00001e026bbea59f1d07d69f8ca5350b",
-                "width": 300
-              },
-              {
-                "height": 64,
-                "url": "https://i.scdn.co/image/ab67616d000048516bbea59f1d07d69f8ca5350b",
-                "width": 64
-              }
-            ],
-            "is_playable": true,
-            "name": "Abyss",
-            "release_date": "2015-03-10",
-            "release_date_precision": "day",
-            "total_tracks": 10,
-            "type": "album",
-            "uri": "spotify:album:2FQieUp8BxPN7OR8fE76TE"
-          },
-          "artists": [
-            {
-              "external_urls": {
-                "spotify": "https://open.spotify.com/artist/06O23tLg0or676h8EEzH7W"
-              },
-              "href": "https://api.spotify.com/v1/artists/06O23tLg0or676h8EEzH7W",
-              "id": "06O23tLg0or676h8EEzH7W",
-              "name": "Pastel Ghost",
-              "type": "artist",
-              "uri": "spotify:artist:06O23tLg0or676h8EEzH7W"
-            }
-          ],
-          "disc_number": 1,
-          "duration_ms": 204124,
-          "explicit": false,
-          "external_ids": {
-            "isrc": "QM6XS1704794"
-          },
-          "external_urls": {
-            "spotify": "https://open.spotify.com/track/1wszdDUhlil6EH3SRkmTZL"
-          },
-          "href": "https://api.spotify.com/v1/tracks/1wszdDUhlil6EH3SRkmTZL",
-          "id": "1wszdDUhlil6EH3SRkmTZL",
-          "is_local": false,
-          "is_playable": true,
-          "name": "Embrace",
-          "track_number": 2,
-          "type": "track",
-          "uri": "spotify:track:1wszdDUhlil6EH3SRkmTZL"
         },
         {
           "album": {
@@ -1202,22 +1100,22 @@
             }
           ],
           "disc_number": 1,
-          "duration_ms": 247000,
+          "duration_ms": 204124,
           "explicit": false,
           "external_ids": {
-            "isrc": "QM6XS1704795"
+            "isrc": "QM6XS1704794"
           },
           "external_urls": {
-            "spotify": "https://open.spotify.com/track/4hrxPxnI4hCZdUusjcGaXh"
+            "spotify": "https://open.spotify.com/track/1wszdDUhlil6EH3SRkmTZL"
           },
-          "href": "https://api.spotify.com/v1/tracks/4hrxPxnI4hCZdUusjcGaXh",
-          "id": "4hrxPxnI4hCZdUusjcGaXh",
+          "href": "https://api.spotify.com/v1/tracks/1wszdDUhlil6EH3SRkmTZL",
+          "id": "1wszdDUhlil6EH3SRkmTZL",
           "is_local": false,
           "is_playable": true,
-          "name": "Clouds",
-          "track_number": 3,
+          "name": "Embrace",
+          "track_number": 2,
           "type": "track",
-          "uri": "spotify:track:4hrxPxnI4hCZdUusjcGaXh"
+          "uri": "spotify:track:1wszdDUhlil6EH3SRkmTZL"
         },
         {
           "album": {
@@ -1600,81 +1498,6 @@
             "artists": [
               {
                 "external_urls": {
-                  "spotify": "https://open.spotify.com/artist/06O23tLg0or676h8EEzH7W"
-                },
-                "href": "https://api.spotify.com/v1/artists/06O23tLg0or676h8EEzH7W",
-                "id": "06O23tLg0or676h8EEzH7W",
-                "name": "Pastel Ghost",
-                "type": "artist",
-                "uri": "spotify:artist:06O23tLg0or676h8EEzH7W"
-              }
-            ],
-            "external_urls": {
-              "spotify": "https://open.spotify.com/album/2FQieUp8BxPN7OR8fE76TE"
-            },
-            "href": "https://api.spotify.com/v1/albums/2FQieUp8BxPN7OR8fE76TE",
-            "id": "2FQieUp8BxPN7OR8fE76TE",
-            "images": [
-              {
-                "height": 640,
-                "url": "https://i.scdn.co/image/ab67616d0000b2736bbea59f1d07d69f8ca5350b",
-                "width": 640
-              },
-              {
-                "height": 300,
-                "url": "https://i.scdn.co/image/ab67616d00001e026bbea59f1d07d69f8ca5350b",
-                "width": 300
-              },
-              {
-                "height": 64,
-                "url": "https://i.scdn.co/image/ab67616d000048516bbea59f1d07d69f8ca5350b",
-                "width": 64
-              }
-            ],
-            "is_playable": true,
-            "name": "Abyss",
-            "release_date": "2015-03-10",
-            "release_date_precision": "day",
-            "total_tracks": 10,
-            "type": "album",
-            "uri": "spotify:album:2FQieUp8BxPN7OR8fE76TE"
-          },
-          "artists": [
-            {
-              "external_urls": {
-                "spotify": "https://open.spotify.com/artist/06O23tLg0or676h8EEzH7W"
-              },
-              "href": "https://api.spotify.com/v1/artists/06O23tLg0or676h8EEzH7W",
-              "id": "06O23tLg0or676h8EEzH7W",
-              "name": "Pastel Ghost",
-              "type": "artist",
-              "uri": "spotify:artist:06O23tLg0or676h8EEzH7W"
-            }
-          ],
-          "disc_number": 1,
-          "duration_ms": 240000,
-          "explicit": false,
-          "external_ids": {
-            "isrc": "QM6XS1704797"
-          },
-          "external_urls": {
-            "spotify": "https://open.spotify.com/track/659mtBqBiCt0Ohz7FI5cZ7"
-          },
-          "href": "https://api.spotify.com/v1/tracks/659mtBqBiCt0Ohz7FI5cZ7",
-          "id": "659mtBqBiCt0Ohz7FI5cZ7",
-          "is_local": false,
-          "is_playable": true,
-          "name": "Skeleton",
-          "track_number": 5,
-          "type": "track",
-          "uri": "spotify:track:659mtBqBiCt0Ohz7FI5cZ7"
-        },
-        {
-          "album": {
-            "album_type": "album",
-            "artists": [
-              {
-                "external_urls": {
                   "spotify": "https://open.spotify.com/artist/2jkl2xJVm71azWAgZKyf42"
                 },
                 "href": "https://api.spotify.com/v1/artists/2jkl2xJVm71azWAgZKyf42",
@@ -1818,6 +1641,156 @@
           "track_number": 5,
           "type": "track",
           "uri": "spotify:track:1YrnDTqvcnUKxAIeXyaEmU"
+        },
+        {
+          "album": {
+            "album_type": "album",
+            "artists": [
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/06O23tLg0or676h8EEzH7W"
+                },
+                "href": "https://api.spotify.com/v1/artists/06O23tLg0or676h8EEzH7W",
+                "id": "06O23tLg0or676h8EEzH7W",
+                "name": "Pastel Ghost",
+                "type": "artist",
+                "uri": "spotify:artist:06O23tLg0or676h8EEzH7W"
+              }
+            ],
+            "external_urls": {
+              "spotify": "https://open.spotify.com/album/2FQieUp8BxPN7OR8fE76TE"
+            },
+            "href": "https://api.spotify.com/v1/albums/2FQieUp8BxPN7OR8fE76TE",
+            "id": "2FQieUp8BxPN7OR8fE76TE",
+            "images": [
+              {
+                "height": 640,
+                "url": "https://i.scdn.co/image/ab67616d0000b2736bbea59f1d07d69f8ca5350b",
+                "width": 640
+              },
+              {
+                "height": 300,
+                "url": "https://i.scdn.co/image/ab67616d00001e026bbea59f1d07d69f8ca5350b",
+                "width": 300
+              },
+              {
+                "height": 64,
+                "url": "https://i.scdn.co/image/ab67616d000048516bbea59f1d07d69f8ca5350b",
+                "width": 64
+              }
+            ],
+            "is_playable": true,
+            "name": "Abyss",
+            "release_date": "2015-03-10",
+            "release_date_precision": "day",
+            "total_tracks": 10,
+            "type": "album",
+            "uri": "spotify:album:2FQieUp8BxPN7OR8fE76TE"
+          },
+          "artists": [
+            {
+              "external_urls": {
+                "spotify": "https://open.spotify.com/artist/06O23tLg0or676h8EEzH7W"
+              },
+              "href": "https://api.spotify.com/v1/artists/06O23tLg0or676h8EEzH7W",
+              "id": "06O23tLg0or676h8EEzH7W",
+              "name": "Pastel Ghost",
+              "type": "artist",
+              "uri": "spotify:artist:06O23tLg0or676h8EEzH7W"
+            }
+          ],
+          "disc_number": 1,
+          "duration_ms": 267000,
+          "explicit": false,
+          "external_ids": {
+            "isrc": "QM6XS1704802"
+          },
+          "external_urls": {
+            "spotify": "https://open.spotify.com/track/4gD62cf8agHxwmlnqfuJRO"
+          },
+          "href": "https://api.spotify.com/v1/tracks/4gD62cf8agHxwmlnqfuJRO",
+          "id": "4gD62cf8agHxwmlnqfuJRO",
+          "is_local": false,
+          "is_playable": true,
+          "name": "Abyss",
+          "track_number": 10,
+          "type": "track",
+          "uri": "spotify:track:4gD62cf8agHxwmlnqfuJRO"
+        },
+        {
+          "album": {
+            "album_type": "album",
+            "artists": [
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/06O23tLg0or676h8EEzH7W"
+                },
+                "href": "https://api.spotify.com/v1/artists/06O23tLg0or676h8EEzH7W",
+                "id": "06O23tLg0or676h8EEzH7W",
+                "name": "Pastel Ghost",
+                "type": "artist",
+                "uri": "spotify:artist:06O23tLg0or676h8EEzH7W"
+              }
+            ],
+            "external_urls": {
+              "spotify": "https://open.spotify.com/album/2FQieUp8BxPN7OR8fE76TE"
+            },
+            "href": "https://api.spotify.com/v1/albums/2FQieUp8BxPN7OR8fE76TE",
+            "id": "2FQieUp8BxPN7OR8fE76TE",
+            "images": [
+              {
+                "height": 640,
+                "url": "https://i.scdn.co/image/ab67616d0000b2736bbea59f1d07d69f8ca5350b",
+                "width": 640
+              },
+              {
+                "height": 300,
+                "url": "https://i.scdn.co/image/ab67616d00001e026bbea59f1d07d69f8ca5350b",
+                "width": 300
+              },
+              {
+                "height": 64,
+                "url": "https://i.scdn.co/image/ab67616d000048516bbea59f1d07d69f8ca5350b",
+                "width": 64
+              }
+            ],
+            "is_playable": true,
+            "name": "Abyss",
+            "release_date": "2015-03-10",
+            "release_date_precision": "day",
+            "total_tracks": 10,
+            "type": "album",
+            "uri": "spotify:album:2FQieUp8BxPN7OR8fE76TE"
+          },
+          "artists": [
+            {
+              "external_urls": {
+                "spotify": "https://open.spotify.com/artist/06O23tLg0or676h8EEzH7W"
+              },
+              "href": "https://api.spotify.com/v1/artists/06O23tLg0or676h8EEzH7W",
+              "id": "06O23tLg0or676h8EEzH7W",
+              "name": "Pastel Ghost",
+              "type": "artist",
+              "uri": "spotify:artist:06O23tLg0or676h8EEzH7W"
+            }
+          ],
+          "disc_number": 1,
+          "duration_ms": 247000,
+          "explicit": false,
+          "external_ids": {
+            "isrc": "QM6XS1704795"
+          },
+          "external_urls": {
+            "spotify": "https://open.spotify.com/track/4hrxPxnI4hCZdUusjcGaXh"
+          },
+          "href": "https://api.spotify.com/v1/tracks/4hrxPxnI4hCZdUusjcGaXh",
+          "id": "4hrxPxnI4hCZdUusjcGaXh",
+          "is_local": false,
+          "is_playable": true,
+          "name": "Clouds",
+          "track_number": 3,
+          "type": "track",
+          "uri": "spotify:track:4hrxPxnI4hCZdUusjcGaXh"
         }
       ]
     },
